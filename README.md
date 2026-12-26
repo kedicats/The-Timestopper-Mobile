@@ -6,6 +6,8 @@ The port includes the Gold Arm, time stop, a mobile HUD, settings, grayscale eff
 
 ## Download
 
+[Download The_Timestopper.zip directly](https://drive.google.com/uc?export=download&id=1o_RYvdwlx0MxLwcqwH9JYi7SL0zTNkpn)
+
 Check [Releases](https://github.com/kedicats/The-Timestopper-Mobile/releases) for mobile builds. Requires Jakitomized Edition and [Cat Loader](https://github.com/kedicats/Cat-Loader). Exact version compatibility is still being verified. The inherited PC source is not an Android build.
 
 Found a bug? [Open an issue](https://github.com/kedicats/The-Timestopper-Mobile/issues) with your game version, loader version and logs.
