@@ -22,7 +22,6 @@ Target: ULTRAKILL Jakitomized Edition with Cat Loader. Exact supported game and 
 
 - Galvin (Voltag): original creator.
 - Hilenaz: mobile port developer.
-- AaronGamingDev: Jakitomized Edition creator.
 - Mister Cat: Cat Loader creator and repository maintainer.
 
 ## AI transparency
