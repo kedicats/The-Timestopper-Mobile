@@ -1,37 +1,21 @@
-# The Timestopper — Mobile
+# The Timestopper Mobile
 
-Unofficial Android port of The Timestopper for ULTRAKILL, developed with permission from the original creator.
+Android port of [The Timestopper](https://github.com/GalvinVoltag/The-Timestopper) for ULTRAKILL, made with Galvin's permission.
 
-[Original PC mod](https://github.com/GalvinVoltag/The-Timestopper) | [Cat Loader](https://github.com/kedicats/Cat-Loader) | [Support Galvin](https://coff.ee/galvinvoltag)
+The port includes the Gold Arm, time stop, a mobile HUD, settings, grayscale effects and sounds. Unlike the PC version, the Gold Arm starts unlocked. Some sound customization options are missing.
 
-## Mobile features
+## Download
 
-- Time-stop gameplay and Gold Arm.
-- Custom mobile configuration menu and HUD.
-- Android asset bundles, grayscale effects and sound effects.
+Check [Releases](https://github.com/kedicats/The-Timestopper-Mobile/releases) for mobile builds. Requires Jakitomized Edition and [Cat Loader](https://github.com/kedicats/Cat-Loader). Exact version compatibility is still being verified. The inherited PC source is not an Android build.
 
-## Differences from PC
-
-The Gold Arm starts unlocked. The original 7-1 unlock sequence and most original sound customization options are not included. HUD, icons and colors may differ.
-
-## Compatibility and status
-
-Target: ULTRAKILL Jakitomized Edition with Cat Loader. Exact supported game and loader versions still need verification. The inherited PC source is not an Android build. No mobile release is claimed by this README.
+Found a bug? [Open an issue](https://github.com/kedicats/The-Timestopper-Mobile/issues) with your game version, loader version and logs.
 
 ## Credits
 
-- Galvin (Voltag): original creator.
-- Hilenaz: mobile port developer.
-- Mister Cat: Cat Loader creator and repository maintainer.
+- [GalvinVoltag](https://github.com/GalvinVoltag) — original mod ([support Galvin](https://coff.ee/galvinvoltag)).
+- Hilenaz — Android port.
+- Mister Cat — Cat Loader and repository maintenance.
 
-## AI transparency
+AI assisted the port and documentation. See [AI usage](AI_USAGE.md) for disclosure. Permission to distribute this port does not constitute a general license for the original code.
 
-AI tools assisted the mobile port and repository documentation. The exact generated or modified code and assets should be documented before release; see [AI disclosure](AI_USAGE.md).
-
-## Permission
-
-The original creator granted permission to fork, publish and distribute the port, subject to responsible use. This is not a blanket open-source license. Original work remains with its respective rights holders.
-
-## Development
-
-See [roadmap](ROADMAP.md) and [contribution guidelines](CONTRIBUTING.md). Report mobile issues in this repository rather than upstream, including game version, loader version, reproduction steps and relevant logs.
+[Contributing](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
