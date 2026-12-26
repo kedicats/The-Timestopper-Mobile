@@ -2,7 +2,7 @@
 
 Android port of [The Timestopper](https://github.com/GalvinVoltag/The-Timestopper) for ULTRAKILL, made with Galvin's permission.
 
-The port includes the Gold Arm, time stop, a mobile HUD, settings, grayscale effects and sounds. Unlike the PC version, the Gold Arm starts unlocked. Some sound customization options are missing.
+The port includes the Gold Arm, time stop, a mobile HUD, settings, grayscale effects and sounds. The updated mobile build includes the original 7-1 Gold Arm unlock secret, sound customization and dedicated touch controls. Minor HUD and icon differences remain.
 
 ## Download
 
